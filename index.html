@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>iMAGiNE Signature</title>
+<meta name="claude:search" content="Marketing website for iMAGiNE Signature, an Indonesian architecture, interior and build studio. The hero turns a sketch into a 3D design and then the finished villa; visitors compare design with result, open project panels, and build a WhatsApp enquiry, in Indonesian or English. Light rounded panels, black and red, condensed headlines. Also: architect portfolio, contractor landing page, jasa arsitek.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Arsitek dan kontraktor dalam satu tim. Merancang dan membangun rumah, villa, dan ruang usaha di Jabodetabek, Cikarang, dan Bandung.">
+<meta property="og:title" content="iMAGiNE Signature | Rumah yang Anda bayangkan, kami bangun">
+<meta property="og:description" content="Arsitek dan kontraktor dalam satu tim. Jabodetabek, Cikarang, dan Bandung.">
+<link rel="icon" href="img/logo.png">
+<link rel="preload" href="fonts/sofia-xc.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add('js')</script>
+<style>
+@font-face{font-family:"Sofia Sans";src:url(fonts/sofia.woff2) format("woff2");font-weight:1 1000;font-display:swap}
+@font-face{font-family:"Sofia Sans Extra Condensed";src:url(fonts/sofia-xc.woff2) format("woff2");font-weight:1 1000;font-display:swap}
+:root{--bg:#f4f3f1;--card:#fff;--ink:#141212;--soft:#5c5654;--line:#d3cfcb;--red:#cf111b;--r:clamp(22px,2.6vw,36px);--pad:max(3.6vw,16px);--gap:clamp(76px,10vw,150px);--ease:cubic-bezier(.2,.75,.2,1);--cut:cubic-bezier(.7,0,.2,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;color-scheme:light;background:var(--bg);color:var(--ink);font:400 17px/1.55 "Sofia Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}img{display:block;max-width:100%}a{color:inherit}
+h1,h2,.big{font-family:"Sofia Sans Extra Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:.94;letter-spacing:-.005em;text-wrap:balance}
+h2{font-size:clamp(44px,6vw,88px)}h3{font-size:clamp(23px,2vw,29px);line-height:1.15;font-weight:600;letter-spacing:-.015em}
+section{padding:var(--gap) var(--pad) 0}.wrap{max-width:1320px;margin:auto}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border:0;border-radius:99px;background:var(--red);color:#fff;font:600 17px/1 "Sofia Sans",sans-serif;text-decoration:none;cursor:pointer;transition:transform .3s var(--ease),background .3s}
+.btn:hover{transform:translateY(-2px);background:#a90c15}.btn:active{transform:scale(.97)}.btn svg{width:21px;height:21px;fill:currentColor;flex:none}
+.cir{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--red);color:#fff;transition:transform .4s var(--ease)}
+.cir svg,.ico svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.js .up{opacity:0;transform:translateY(56px);transition:opacity .8s var(--ease),transform 1s var(--ease);transition-delay:calc(var(--i,0)*110ms)}.js .up.in{opacity:1;transform:none}
+@media(max-width:860px){.btn{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .up{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:fixed;z-index:30;top:22px;left:0;right:0;margin:auto;width:min(1276px,100% - 2*var(--pad));display:flex;align-items:center;gap:30px;padding:7px 7px 7px 12px;border-radius:99px;background:rgba(255,255,255,.93);backdrop-filter:blur(16px);box-shadow:0 8px 30px rgba(20,18,18,.09)}
+nav .logo{display:flex;align-items:center;gap:9px;margin-right:auto;min-height:44px;font-weight:700;font-size:18px;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+nav .logo img{flex:none;width:40px;height:40px;border-radius:50%}
+nav .to{font-weight:500;font-size:16px;text-decoration:none;padding:11px 0}nav .to:hover{color:var(--red)}
+nav .btn{min-height:46px;width:auto;padding:0 22px;font-size:16px}
+.lang{display:flex;padding:3px;border-radius:99px;background:rgba(20,18,18,.08)}
+.lang button{min-width:42px;height:40px;padding:0;border:0;border-radius:99px;background:none;color:var(--ink);font:600 15px/1 "Sofia Sans",sans-serif;cursor:pointer;transition:background .25s,color .25s}
+.lang button[aria-pressed=true]{background:var(--ink);color:#fff}
+@media(max-width:410px){nav{padding-left:9px!important}nav .logo{font-size:16px;gap:7px}nav .logo img{width:34px;height:34px}.lang button{min-width:36px}}
+.mbtn{display:none;place-items:center;width:46px;height:46px;padding:0;border:0;border-radius:50%;background:var(--ink);color:#fff;cursor:pointer}
+.mbtn svg{width:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+/* Full-screen menu: a circle that grows out of the menu button. It sits outside nav because nav's backdrop-filter would trap it. */
+#menu{position:fixed;inset:0;width:100%;height:100dvh;max-width:none;max-height:none;margin:0;border:0;padding:14px var(--pad) max(26px,env(safe-area-inset-bottom));background:var(--red);color:#fff;overflow-y:auto;overscroll-behavior:contain;--at:calc(100% - var(--pad) - 30px) 44px}
+#menu[open]{display:flex;flex-direction:column;animation:buka .7s var(--cut) both}#menu.shut{animation:tutup .5s var(--cut) both}#menu::backdrop{background:none}
+@keyframes buka{from{clip-path:circle(0 at var(--at))}to{clip-path:circle(150vmax at var(--at))}}@keyframes tutup{from{clip-path:circle(150vmax at var(--at))}to{clip-path:circle(0 at var(--at))}}
+#menu header{flex:none;display:flex;align-items:center;justify-content:space-between;padding:7px 7px 7px 12px;font-weight:700;font-size:18px;letter-spacing:-.02em}
+#menu header .mbtn{display:grid;background:#fff;color:var(--ink)}
+#menu ul{margin:auto 0;padding:20px 0}#menu li{border-bottom:1px solid rgba(255,255,255,.38);overflow:hidden}
+#menu li a{display:block;padding:.13em 6px .15em;font:700 min(17.5vw,10.5svh,96px)/1 "Sofia Sans Extra Condensed","Arial Narrow",sans-serif;text-transform:uppercase;text-decoration:none;animation:naik .7s calc(.2s + var(--i)*65ms) var(--ease) both}
+@keyframes naik{from{transform:translateY(105%)}}#menu li a:active{opacity:.7}
+#menu p{flex:none;display:flex;flex-wrap:wrap;gap:0 26px;padding:0 6px}#menu p a{padding:10px 0;font-size:18px;text-underline-offset:5px}
+#menu :focus-visible{outline-color:#fff;outline-offset:-3px}
+html:has(#menu[open]){overflow:hidden}
+@media(max-width:1000px){nav{top:14px;gap:8px}nav>.to,nav>.btn{display:none}nav .mbtn{display:grid}}
+</style>
+<nav aria-label="Utama">
+  <a class="logo" href="#top"><img src="img/logo.png" alt="" width="40" height="40">iMAGiNE Signature</a>
+  <a class="to" href="#layanan">Layanan</a><a class="to" href="#proyek">Proyek</a><a class="to" href="#proses">Cara kerja</a><a class="to" href="#kontak">Kontak</a>
+  <div class="lang" role="group" aria-label="Bahasa / Language"><button type="button" data-lang="id" lang="id" aria-label="Bahasa Indonesia" aria-pressed="true">ID</button><button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button></div>
+  <a class="btn" href="#mulai">Mulai proyek</a>
+  <button class="mbtn" id="menuBtn" type="button" aria-label="Buka menu" aria-haspopup="dialog"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7h14M3 13h14"/></svg></button>
+</nav>
+<dialog id="menu" aria-label="Menu">
+  <header>iMAGiNE Signature<button class="mbtn" id="menuX" type="button" aria-label="Tutup menu"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4 4 16"/></svg></button></header>
+  <ul><li><a style="--i:0" href="#layanan">Layanan</a></li><li><a style="--i:1" href="#proyek">Proyek</a></li><li><a style="--i:2" href="#proses">Cara kerja</a></li><li><a style="--i:3" href="#mulai">Mulai proyek</a></li><li><a style="--i:4" href="#kontak">Kontak</a></li></ul>
+  <p><a href="https://wa.me/62817747555">WhatsApp</a><a href="tel:+62817747555">+62 817-747-555</a></p>
+</dialog>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:10px;padding:10px;height:100svh;min-height:640px;max-height:920px;max-width:1720px;margin:auto}
+.say{container-type:inline-size;background:#fff;border-radius:var(--r);padding:110px clamp(24px,3.4vw,60px) clamp(28px,3.4vw,52px);display:flex;flex-direction:column;justify-content:flex-end}
+.say h1{font-size:min(18cqw,17svh,150px);line-height:.86;text-transform:uppercase}
+.say h1 span{display:block;white-space:nowrap}
+.say b{font-weight:600;color:var(--ink)}
+.say p{margin:clamp(18px,2.4vw,30px) 0 clamp(22px,2.6vw,34px);max-width:29em;font-size:clamp(18px,1.4vw,21px);line-height:1.45;color:var(--soft)}
+.say div{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center}.say div a:not(.btn){font-weight:600;text-underline-offset:6px;padding:12px 0}
+.stage{position:relative;overflow:hidden;border-radius:var(--r);background:#fdf9f6}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:32% 50%;transition:clip-path 1.15s var(--cut)}
+.stage img:nth-child(3){object-position:60% 50%}
+.js .stage img:nth-child(n+2):not(.on){clip-path:inset(0 100% 0 0)}
+.tabs{position:absolute;left:14px;right:14px;bottom:14px;display:flex;gap:6px;padding:6px;border-radius:99px;background:rgba(20,18,18,.8);backdrop-filter:blur(12px);width:fit-content;max-width:calc(100% - 28px)}
+.tabs button{min-height:44px;padding:0 20px;border:0;border-radius:99px;background:none;color:#fff;font:500 16px/1 "Sofia Sans",sans-serif;cursor:pointer;white-space:nowrap;transition:background .4s,color .4s}
+.tabs button[aria-pressed=true]{background:#fff;color:var(--ink)}
+@media(max-width:860px){.hero{display:flex;flex-direction:column-reverse;height:auto;min-height:calc(100svh - 10px);max-height:none}
+.stage{flex:1 0 40svh;min-height:280px}.stage img{object-position:30% 50%}.say{padding:26px 22px 24px}.say h1{font-size:min(18cqw,15svh)}.say p{margin:14px 0 18px}.say div a:not(.btn){display:none}.tabs button{padding:0 14px}}
+</style>
+<header class="hero" id="top">
+  <div class="say">
+    <h1><span>Rumah yang</span> <span>Anda bayangkan,</span> <span>kami bangun.</span></h1>
+    <p><b>Arsitek dan kontraktor dalam satu tim.</b> Kami merancang lalu membangun rumah, villa, dan ruang usaha di Jabodetabek, Cikarang, dan Bandung.</p>
+    <div><a class="btn" id="wa" href="https://wa.me/62817747555?text=Halo%20iMAGiNE%20Signature%2C%20saya%20ingin%20konsultasi%20proyek."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.500 3 2 6.800 2 11.500c0 2.500 1.300 4.800 3.400 6.300L4.500 22l4.700-2.300c.9.200 1.800.3 2.800.3 5.500 0 10-3.800 10-8.500S17.500 3 12 3Z"/></svg>Konsultasi via WhatsApp</a><a href="#proyek">Lihat proyek kami</a></div>
+  </div>
+  <div class="stage" id="stage">
+    <img src="img/villa-sketsa.jpg" alt="Ilustrasi sketsa Villa Coolibah"><img src="img/villa-desain.jpg" alt="Desain 3D Villa Coolibah"><img src="img/villa-jadi.jpg" alt="Villa Coolibah setelah selesai dibangun" fetchpriority="high">
+    <div class="tabs" role="group" aria-label="Tahap Villa Coolibah"><button type="button" aria-pressed="false">Sketsa</button><button type="button" aria-pressed="false">Desain 3D</button><button type="button" aria-pressed="true">Terbangun</button></div>
+  </div>
+</header>
+
+<style>
+.head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:18px 60px;align-items:end;margin-bottom:clamp(28px,3.6vw,54px)}.head p{color:var(--soft);font-size:18px;max-width:30em}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.trio a{position:relative;display:flex;flex-direction:column;justify-content:flex-end;height:clamp(400px,38vw,540px);padding:clamp(22px,2.2vw,34px);padding-right:96px;border-radius:var(--r) var(--r) 0;border-bottom-left-radius:var(--r);overflow:hidden;text-decoration:none;color:#fff;background:var(--ink)}
+.trio img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:scale .9s var(--ease)}.trio a:hover img{scale:1.06}
+.trio a::before{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(rgba(12,10,10,0) 30%,rgba(12,10,10,.9) 82%)}
+.trio h3,.trio p{position:relative;z-index:1}.trio h3{font-size:clamp(26px,2.4vw,34px);margin-bottom:8px}.trio p{max-width:21em}
+.notch{position:absolute;z-index:1;right:0;bottom:0;width:78px;height:78px;display:grid;place-items:end;background:var(--bg);border-top-left-radius:30px}
+.notch::before,.notch::after{content:"";position:absolute;width:24px;height:24px;background:radial-gradient(circle at 0 0,transparent 23.500px,var(--bg) 24px)}
+.notch::before{right:0;top:-24px}.notch::after{right:78px;bottom:0}.notch .cir{width:62px;height:62px}.trio a:hover .cir{transform:rotate(45deg)}
+.trio a:focus-visible{outline-offset:-6px;outline-color:#fff}
+.run{overflow:hidden;margin-top:clamp(30px,4vw,60px)}
+.run ul{display:flex;width:max-content;animation:run 70s linear infinite}.run:hover ul{animation-play-state:paused}@keyframes run{to{transform:translateX(-50%)}}
+.run li{margin-right:12px;height:72px;border-radius:99px;display:flex;align-items:center;padding:0 32px;background:#fff;font-size:21px;font-weight:600;white-space:nowrap}
+@media(max-width:860px){.head,.trio{grid-template-columns:minmax(0,1fr)}.trio a{height:350px}.run li{height:60px;font-size:18px;padding:0 24px}}
+</style>
+<section id="layanan"><div class="wrap">
+  <div class="head up"><h2>Dari fondasi sampai lukisan di dinding</h2><p>Pilih satu pekerjaan, atau serahkan seluruh rumah kepada kami.</p></div>
+  <div class="trio">
+    <a class="up" href="#mulai" data-pilih="Arsitektur"><img src="img/cilandak-jadi.jpg" alt="" loading="lazy"><h3>Arsitektur dan bangun</h3><p>Desain 3D, gambar kerja, dan pembangunannya di lapangan.</p><span class="notch"><i class="cir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></i></span></a>
+    <a class="up" style="--i:1" href="#mulai" data-pilih="Desain interior"><h3>Interior</h3><p>Lantai, pintu, kaca, dinding, dan cat yang dirancang sebagai satu ruang.</p><img src="img/villa-dapur.jpg" alt="" loading="lazy"><span class="notch"><i class="cir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></i></span></a>
+    <a class="up" style="--i:2" href="#mulai" data-pilih="Furniture"><img src="img/cilandak-malam.jpg" alt="" loading="lazy"><h3>Furniture dan seni</h3><p>Furniture, dekorasi, patung, lukisan, dan kerajinan tangan.</p><span class="notch"><i class="cir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></i></span></a>
+  </div>
+</div></section>
+<div class="run"><ul id="run"></ul></div>
+
+<style>
+.cmp{position:relative;--x:50%;height:min(72svh,760px);min-height:380px;overflow:hidden;border-radius:var(--r);background:var(--ink)}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 45%}
+.cmp img+img{clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y;z-index:2}
+.cmp .bar{position:absolute;inset:0 auto 0 var(--x);width:3px;margin-left:-1.5px;background:#fff;pointer-events:none}
+.cmp .cir{position:absolute;top:50%;left:50%;translate:-50% -50%;width:64px;height:64px}
+.cmp input:focus-visible~.bar .cir{outline:4px solid #fff}
+.tag{position:absolute;top:18px;padding:8px 17px;border-radius:99px;background:rgba(20,18,18,.82);color:#fff;font-size:16px;font-weight:500}.tag.l{left:18px}.tag.r{right:18px}
+@media(max-width:860px){.cmp{height:58svh}}
+</style>
+<section><div class="wrap">
+  <div class="head up"><h2>Yang digambar, itu yang dibangun</h2><p>Cilandak Residence, Jakarta Selatan. Geser untuk membandingkan desain 3D dengan rumah yang sudah berdiri.</p></div>
+  <div class="cmp up" id="cmp">
+    <img src="img/cilandak-jadi.jpg" alt="Foto Cilandak Residence setelah dibangun" loading="lazy"><img src="img/cilandak-desain.jpg" alt="Desain 3D Cilandak Residence" loading="lazy">
+    <input type="range" id="banding" min="0" max="100" value="50" aria-label="Bandingkan desain 3D dan hasil jadi">
+    <div class="bar"><i class="cir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg></i></div>
+    <span class="tag l">Desain 3D</span><span class="tag r">Hasil jadi</span>
+  </div>
+</div></section>
+
+<style>
+.rooms{display:flex;gap:12px;height:clamp(500px,48vw,660px)}
+.room{position:relative;flex:1 1 0;overflow:hidden;border-radius:var(--r);background:var(--ink);color:#fff;cursor:pointer;transition:flex-grow .9s var(--cut)}
+.room.on{flex-grow:4.6;cursor:default}
+.room>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.room::after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(12,10,10,.92) 72%)}
+.room button{position:absolute;inset:0;z-index:2;width:100%;border:0;background:none;cursor:inherit;border-radius:inherit}.room button:focus-visible{outline-offset:-6px;outline-color:#fff}
+.room h3{position:absolute;z-index:1;left:30px;bottom:30px;font-size:27px;white-space:nowrap;transform-origin:0 100%;transform:translate(27px,0) rotate(-90deg);transition:opacity .25s}
+.room.on h3{opacity:0}
+.fact{position:absolute;z-index:1;left:0;bottom:0;width:min(780px,60vw);padding:clamp(22px,2.6vw,38px);opacity:0;transition:opacity .2s}.room.on .fact{opacity:1;transition:opacity .5s .5s}
+.fact .big{font-size:clamp(40px,4.4vw,64px)}.fact dl{display:flex;flex-wrap:wrap;gap:14px 38px;margin-top:20px}.fact dt{font-size:15px;opacity:.82}.fact dd{font-size:23px;font-weight:600;line-height:1.2}
+.room small{position:absolute;z-index:1;top:18px;left:18px;padding:7px 15px;border-radius:99px;background:rgba(20,18,18,.8);font-size:15px;opacity:0;transition:opacity .4s}.room.on small{opacity:1}
+@media(max-width:860px){.rooms{flex-direction:column;height:auto}.room,.room.on{flex:none;height:500px}.room h3,.room button{display:none}.room .fact,.room small{opacity:1}.fact{width:100%}}
+</style>
+<section id="proyek"><div class="wrap">
+  <div class="head up"><h2>Proyek yang sudah berdiri</h2><p>Rumah peristirahatan, hunian kota, dan klinik. Setiap ruang mengikuti orang yang memakainya.</p></div>
+  <div class="rooms up" id="rooms">
+    <article class="room on"><img src="img/villa-jadi.jpg" alt="Villa Coolibah dengan ruang makan berdinding kaca" loading="lazy"><button type="button" aria-label="Tampilkan Villa Coolibah"></button><small>Foto</small><h3 aria-hidden="true">Villa Coolibah</h3>
+      <div class="fact"><p class="big">Villa Coolibah</p><p>Cimacan, Cipanas, Cianjur</p><dl><div><dt>Bangunan</dt><dd>1.000 m²</dd></div><div><dt>Lahan</dt><dd>3.500 m²</dd></div><div><dt>Kamar</dt><dd>6 tidur, 7 mandi</dd></div><div><dt>Tahun</dt><dd>2015</dd></div></dl></div></article>
+    <article class="room"><img src="img/cilandak-taman.jpg" alt="Taman dan teras Cilandak Residence di malam hari" loading="lazy" style="object-position:20% 40%"><button type="button" aria-label="Tampilkan Cilandak Residence"></button><small>Foto</small><h3 aria-hidden="true">Cilandak Residence</h3>
+      <div class="fact"><p class="big">Cilandak Residence</p><p>Cilandak, Jakarta Selatan</p><dl><div><dt>Bangunan</dt><dd>±400 m²</dd></div><div><dt>Lahan</dt><dd>±500 m²</dd></div><div><dt>Kamar</dt><dd>5 tidur, 5 mandi</dd></div><div><dt>Tahun</dt><dd>2017</dd></div></dl></div></article>
+    <article class="room"><img src="img/tanzil.jpg" alt="Desain ruang Tanzil Dental Care dengan kabinet putih dan cokelat" loading="lazy"><button type="button" aria-label="Tampilkan Tanzil Dental Care"></button><small>Desain 3D</small><h3 aria-hidden="true">Tanzil Dental Care</h3>
+      <div class="fact"><p class="big">Tanzil Dental Care</p><p>Pondok Pinang, Jakarta Selatan</p><dl><div><dt>Jenis</dt><dd>Klinik gigi</dd></div><div><dt>Gaya</dt><dd>Minimalis</dd></div><div><dt>Tahun</dt><dd>2018</dd></div></dl></div></article>
+  </div>
+</div></section>
+
+<style>
+.kerja{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(34px,6vw,100px);align-items:start}
+.foto{position:sticky;top:100px}.foto figure{height:min(70svh,680px);border-radius:var(--r);overflow:hidden}
+.foto figure img{width:100%;height:116%;object-fit:cover;object-position:22% 50%;transform:translateY(calc(var(--p,.5)*-13%))}
+.foto a{position:absolute;right:-34px;top:-34px;width:148px;height:148px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;text-align:center;font-weight:600;font-size:19px;line-height:1.2;text-decoration:none;transition:transform .5s var(--ease)}.foto a:hover{transform:scale(1.07) rotate(-6deg)}
+.steps li{display:grid;grid-template-columns:58px minmax(0,1fr);gap:22px;padding:clamp(26px,3vw,42px) 0;border-bottom:1px solid var(--line)}.steps li:first-child{padding-top:0}
+.ico{display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:var(--ink);color:#fff}.steps p{margin-top:6px;color:var(--soft);font-size:18px;max-width:32em}
+@media(max-width:860px){.kerja{grid-template-columns:minmax(0,1fr)}.foto{position:relative;top:0}.foto figure{height:360px}.foto a{right:-4px;width:122px;height:122px;font-size:17px}}
+</style>
+<section id="proses"><div class="wrap">
+  <div class="head up"><h2>Cara kami bekerja</h2><p>Satu tim menemani Anda dari obrolan pertama sampai bangunan selesai.</p></div>
+  <div class="kerja">
+    <div class="foto"><figure data-p><img src="img/villa-tangga.jpg" alt="Desain 3D ruang tangga Villa Coolibah" loading="lazy"></figure><a href="#mulai">Mulai<br>proyek</a></div>
+    <ol class="steps" id="steps"></ol>
+  </div>
+</div></section>
+
+<style>
+.kotak{background:#fff;border-radius:var(--r);padding:clamp(24px,4.4vw,72px)}
+.brief{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(30px,5vw,80px);align-items:start;margin-top:clamp(28px,3.4vw,50px)}
+fieldset{border:0;margin:0 0 32px;padding:0}legend,.t{display:block;padding:0;margin-bottom:14px;font-size:21px;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:9px}.chips label{position:relative}
+.chips input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.chips span{display:flex;align-items:center;min-height:46px;padding:0 19px;border-radius:99px;background:var(--bg);font-weight:500;transition:background .25s,color .25s}
+.chips label:hover span{background:#e5e2de}.chips input:checked+span{background:var(--ink);color:#fff}.chips input:focus-visible+span{outline:3px solid var(--red);outline-offset:3px}
+textarea{width:100%;min-height:104px;padding:15px 18px;border:1.5px solid #97908c;border-radius:20px;font:inherit;color:inherit;background:#fff;resize:vertical}
+.pesan{position:sticky;top:100px;background:var(--ink);color:#fff;padding:clamp(22px,2.4vw,36px);border-radius:var(--r)}
+.pesan output{display:block;margin:18px 0 20px;padding:18px 20px;background:#fff;color:var(--ink);border-radius:20px 20px 20px 5px;white-space:pre-wrap;overflow-wrap:anywhere}
+.pesan .btn{width:100%}.pesan p{margin-top:14px;font-size:16px;opacity:.86}
+@media(max-width:860px){.brief{grid-template-columns:minmax(0,1fr)}.pesan{position:static}}
+</style>
+<section id="mulai"><div class="wrap kotak">
+  <h2>Ceritakan proyek Anda</h2>
+  <form class="brief" id="brief">
+    <div>
+      <fieldset><legend>Apa yang ingin dikerjakan?</legend><div class="chips" id="jasa"></div></fieldset>
+      <fieldset><legend>Di mana lokasinya?</legend><div class="chips" id="kota"></div></fieldset>
+      <label class="t" for="cerita">Ada yang ingin ditambahkan?</label>
+      <textarea id="cerita" maxlength="600" placeholder="Misalnya: renovasi rumah dua lantai, lahan 120 m²"></textarea>
+    </div>
+    <aside class="pesan"><h3>Pesan Anda</h3><output id="pesan"></output>
+      <a class="btn" id="kirim" href="https://wa.me/62817747555">Kirim lewat WhatsApp</a>
+      <p>Anda masih bisa mengubahnya di WhatsApp sebelum mengirim. Atau telepon <a href="tel:+62817747555">+62 817-747-555</a>.</p></aside>
+  </form>
+</div></section>
+
+<style>
+footer{margin:var(--gap) 10px 10px;border-radius:var(--r);background:var(--red);color:#fff;padding:clamp(48px,6vw,90px) max(3vw,22px) 26px;overflow:hidden}
+.kol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px}
+.kol h3{font-size:17px;margin-bottom:6px;letter-spacing:0}.kol a{display:block;padding:9px 0;font-size:18px;text-underline-offset:5px;text-decoration-thickness:1px;overflow-wrap:anywhere}.kol p{font-size:18px;padding:9px 0}
+.akhir{margin-top:clamp(36px,4vw,60px);padding-top:22px;border-top:1px solid rgba(255,255,255,.38)}
+@media(max-width:860px){.kol{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.kol{grid-template-columns:minmax(0,1fr);gap:26px}}
+</style>
+<footer id="kontak"><div class="wrap">
+  <div class="kol">
+    <div><h3>Hubungi kami</h3><a href="https://wa.me/62817747555">WhatsApp</a><a href="tel:+62817747555">+62 817-747-555</a><a href="mailto:imagine.signature@yahoo.com">imagine.signature@yahoo.com</a></div>
+    <div><h3>Studio</h3><p>Mandar XXI DD 11 No. 22<br>Tangerang, Banten 15412</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Mandar+XXI+DD+11+No.+22+Tangerang+Banten+15412">Buka di Google Maps</a></div>
+    <div><h3>Ikuti karya kami</h3><a href="https://www.instagram.com/imaginesignature/">Instagram</a><a href="https://www.facebook.com/imaginesignature/">Facebook</a><a href="https://www.arsitag.com/profile/imagine-signature">Arsitag</a></div>
+    <div><h3>Wilayah layanan</h3><p>Seluruh Jakarta, Bogor, Depok, Tangerang, Tangerang Selatan, Bekasi, Cikarang, dan Bandung</p></div>
+  </div>
+  <p class="akhir">© <span id="th">2026</span> iMAGiNE Signature</p>
+</div></footer>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"iMAGiNE Signature","telephone":"+62817747555","email":"imagine.signature@yahoo.com","address":{"@type":"PostalAddress","streetAddress":"Mandar XXI DD 11 No. 22","addressLocality":"Tangerang","addressRegion":"Banten","postalCode":"15412","addressCountry":"ID"},"areaServed":["Jakarta","Bogor","Depok","Tangerang","Tangerang Selatan","Bekasi","Cikarang","Bandung"],"sameAs":["https://www.instagram.com/imaginesignature/","https://www.facebook.com/imaginesignature/","https://www.arsitag.com/profile/imagine-signature"]}</script>
+<script>
+{
+const $=i=>document.getElementById(i),all=(s,r=document)=>[...r.querySelectorAll(s)],calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+// Hero: sketch, then 3D design, then the finished villa
+const pics=all('#stage img'),tabs=all('#stage button');let timers=[];
+const tahap=n=>{pics.forEach((p,i)=>p.classList.toggle('on',i<=n));tabs.forEach((t,i)=>t.setAttribute('aria-pressed',i===n))};
+tabs.forEach((t,i)=>t.addEventListener('click',()=>{timers.forEach(clearTimeout);tahap(i)}));
+if(calm)tahap(2);else{tahap(0);timers=[setTimeout(tahap,900,1),setTimeout(tahap,2200,2)]}
+
+// Generated lists
+const jasa=['Arsitektur','Desain interior','3D','Furniture','Flooring','Pintu','Kaca','Interior wall','Painting','Dekorasi'],
+kota=['Jakarta Selatan','Jakarta Pusat','Jakarta Timur','Jakarta Barat','Jakarta Utara','Bogor','Bekasi','Depok','Tangerang','Tangerang Selatan','Cikarang','Bandung'],
+langkah=[['Konsultasi','Ceritakan kebutuhan, lokasi, gaya, dan anggaran Anda.','M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5'],
+['Desain 3D','Lihat bentuk, bahan, dan cahayanya dulu. Lebih mudah diubah saat masih berupa gambar.','M12 3l8 4.500v9L12 21l-8-4.500v-9zM4 7.500l8 4.500 8-4.500M12 12v9'],
+['Material dan detail','Lantai, pintu, kaca, dinding, dan furniture dipilih bersama supaya menyatu.','M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z'],
+['Pembangunan','Tim yang merancang juga yang mengawal pengerjaannya di lapangan.','M3 20h18M5 20V10l7-6 7 6v10M10 20v-6h4v6']];
+const pita=jasa.map((v,i)=>`<li>${v}</li>`).join('');
+$('run').innerHTML=pita+pita.replaceAll('<li','<li aria-hidden="true"').repeat(3);
+$('steps').innerHTML=langkah.map(([h,p,d])=>`<li class="up"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg></span><div><h3>${h}</h3><p>${p}</p></div></li>`).join('');
+
+// Reveal once
+const muncul=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;muncul.unobserve(e.target);e.target.classList.add('in');}),{threshold:.12});
+all('.up').forEach(e=>muncul.observe(e));
+
+// Scroll-linked motion in plain JS, so Firefox gets it too
+const par=all('[data-p]'),cmp=$('cmp'),bd=$('banding');let pegang=calm,jalan=false;
+const naik=(r,a,b)=>Math.max(0,Math.min(1,(a*innerHeight-r.top)/((a-b)*innerHeight)));
+const gulir=()=>{jalan=false;
+  par.forEach(e=>{const r=e.getBoundingClientRect();if(r.bottom>-200&&r.top<innerHeight+200)e.style.setProperty('--p',Math.max(0,Math.min(1,(innerHeight-r.top)/(innerHeight+r.height))).toFixed(3))});
+  if(!pegang){const v=92-naik(cmp.getBoundingClientRect(),.8,.1)*44;bd.value=v;cmp.style.setProperty('--x',v+'%')}};
+if(!calm){addEventListener('scroll',()=>{if(!jalan){jalan=true;requestAnimationFrame(gulir)}},{passive:true});addEventListener('resize',gulir);gulir()}
+bd.addEventListener('input',()=>{pegang=true;cmp.style.setProperty('--x',bd.value+'%')});
+
+// Project panels
+const rooms=all('.room'),buka=r=>rooms.forEach(x=>{x.classList.toggle('on',x===r);x.querySelector('button').setAttribute('aria-expanded',x===r)});
+rooms.forEach(r=>{r.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')buka(r)});r.addEventListener('click',()=>buka(r));r.addEventListener('focusin',()=>buka(r))});buka(rooms[0]);
+
+// WhatsApp brief
+const chip=(a,t,n)=>a.map((v,i)=>`<label><input type="${t}" name="${n}" id="${n}-${i}" value="${v}"><span>${v}</span></label>`).join('');
+$('jasa').innerHTML=chip(jasa,'checkbox','j');$('kota').innerHTML=chip(kota,'radio','k');
+const sapa={id:'Halo iMAGiNE Signature, saya ingin konsultasi proyek.',en:'Hello iMAGiNE Signature, I would like to discuss a project.'};let bhs='id';
+const tulis=()=>{const pilih=n=>all(`[name=${n}]:checked`).map(e=>e.nextElementSibling.textContent).join(', '),j=pilih('j'),k=pilih('k'),c=$('cerita').value.trim(),
+  m=sapa[bhs]+(j&&'\n'+(bhs==='en'?'Services: ':'Kebutuhan: ')+j)+(k&&'\n'+(bhs==='en'?'Location: ':'Lokasi: ')+k)+(c&&'\n'+c);
+  $('pesan').textContent=m;$('kirim').href='https://wa.me/62817747555?text='+encodeURIComponent(m)};
+$('brief').addEventListener('input',tulis);$('brief').addEventListener('submit',e=>e.preventDefault());tulis();
+all('[data-pilih]').forEach(a=>a.addEventListener('click',()=>{$('j-'+jasa.indexOf(a.dataset.pilih)).checked=true;tulis()}));
+
+// Language: English is looked up by the Indonesian text on the page. Change an Indonesian sentence and change its key here too.
+const EN={
+'Layanan':'Services','Proyek':'Projects','Cara kerja':'How we work','Kontak':'Contact','Mulai proyek':'Start a project','Mulai':'Start a','proyek':'project','Buka menu':'Open menu','Tutup menu':'Close menu','Utama':'Main',
+'Rumah yang':'The home','Anda bayangkan,':'you imagine,','kami bangun.':'built.',
+'Arsitek dan kontraktor dalam satu tim.':'Architect and contractor in one team.',
+'Kami merancang lalu membangun rumah, villa, dan ruang usaha di Jabodetabek, Cikarang, dan Bandung.':'We design and build homes, villas and business spaces in Greater Jakarta, Cikarang and Bandung.',
+'Konsultasi via WhatsApp':'Chat on WhatsApp','Lihat proyek kami':'See our projects','Sketsa':'Sketch','Desain 3D':'3D design','Terbangun':'Built','Tahap Villa Coolibah':'Villa Coolibah stages',
+'Dari fondasi sampai lukisan di dinding':'From the foundation to the painting on the wall','Pilih satu pekerjaan, atau serahkan seluruh rumah kepada kami.':'Choose a single job, or leave the whole house to us.',
+'Arsitektur dan bangun':'Design and build','Desain 3D, gambar kerja, dan pembangunannya di lapangan.':'3D design, working drawings and construction on site.',
+'Lantai, pintu, kaca, dinding, dan cat yang dirancang sebagai satu ruang.':'Floors, doors, glass, walls and paint, designed as one space.',
+'Furniture dan seni':'Furniture and art','Furniture, dekorasi, patung, lukisan, dan kerajinan tangan.':'Furniture, decoration, sculpture, paintings and handicrafts.',
+'Yang digambar, itu yang dibangun':'What we draw is what we build','Cilandak Residence, Jakarta Selatan. Geser untuk membandingkan desain 3D dengan rumah yang sudah berdiri.':'Cilandak Residence, South Jakarta. Drag to compare the 3D design with the finished house.','Hasil jadi':'Finished','Bandingkan desain 3D dan hasil jadi':'Compare the 3D design and the finished house',
+'Proyek yang sudah berdiri':'Projects already standing','Rumah peristirahatan, hunian kota, dan klinik. Setiap ruang mengikuti orang yang memakainya.':'A holiday villa, a city home and a clinic. Every space is shaped by the people who use it.',
+'Foto':'Photo','Bangunan':'Building','Lahan':'Land','Kamar':'Rooms','Tahun':'Year','Jenis':'Type','Gaya':'Style','1.000 m²':'1,000 m²','3.500 m²':'3,500 m²','6 tidur, 7 mandi':'6 bed, 7 bath','5 tidur, 5 mandi':'5 bed, 5 bath','Klinik gigi':'Dental clinic','Minimalis':'Minimalist',
+'Cilandak, Jakarta Selatan':'Cilandak, South Jakarta','Pondok Pinang, Jakarta Selatan':'Pondok Pinang, South Jakarta','Tampilkan Villa Coolibah':'Show Villa Coolibah','Tampilkan Cilandak Residence':'Show Cilandak Residence','Tampilkan Tanzil Dental Care':'Show Tanzil Dental Care',
+'Cara kami bekerja':'How we work','Satu tim menemani Anda dari obrolan pertama sampai bangunan selesai.':'One team stays with you from the first conversation to the finished building.',
+'Konsultasi':'Consultation','Ceritakan kebutuhan, lokasi, gaya, dan anggaran Anda.':'Tell us your needs, location, style and budget.','Lihat bentuk, bahan, dan cahayanya dulu. Lebih mudah diubah saat masih berupa gambar.':'See the shape, materials and light first. Changes are easier while it is still a drawing.',
+'Material dan detail':'Materials and details','Lantai, pintu, kaca, dinding, dan furniture dipilih bersama supaya menyatu.':'Floors, doors, glass, walls and furniture are chosen together so they belong together.','Pembangunan':'Construction','Tim yang merancang juga yang mengawal pengerjaannya di lapangan.':'The team that designs it also oversees the work on site.',
+'Ceritakan proyek Anda':'Tell us about your project','Apa yang ingin dikerjakan?':'What do you need done?','Di mana lokasinya?':'Where is it?','Ada yang ingin ditambahkan?':'Anything to add?','Misalnya: renovasi rumah dua lantai, lahan 120 m²':'For example: renovating a two-storey house on 120 m² of land',
+'Pesan Anda':'Your message','Kirim lewat WhatsApp':'Send on WhatsApp','Anda masih bisa mengubahnya di WhatsApp sebelum mengirim. Atau telepon':'You can still edit it in WhatsApp before sending. Or call',
+'Arsitektur':'Architecture','Desain interior':'Interior design','Pintu':'Doors','Kaca':'Glass','Interior wall':'Interior walls','Dekorasi':'Decoration',
+'Jakarta Selatan':'South Jakarta','Jakarta Pusat':'Central Jakarta','Jakarta Timur':'East Jakarta','Jakarta Barat':'West Jakarta','Jakarta Utara':'North Jakarta','Tangerang Selatan':'South Tangerang',
+'Hubungi kami':'Contact us','Buka di Google Maps':'Open in Google Maps','Ikuti karya kami':'Follow our work','Wilayah layanan':'Service area','Seluruh Jakarta, Bogor, Depok, Tangerang, Tangerang Selatan, Bekasi, Cikarang, dan Bandung':'All of Jakarta, Bogor, Depok, Tangerang, South Tangerang, Bekasi, Cikarang and Bandung',
+'Ilustrasi sketsa Villa Coolibah':'Sketch illustration of Villa Coolibah','Desain 3D Villa Coolibah':'3D design of Villa Coolibah','Villa Coolibah setelah selesai dibangun':'Villa Coolibah after completion','Foto Cilandak Residence setelah dibangun':'Photo of the finished Cilandak Residence','Desain 3D Cilandak Residence':'3D design of Cilandak Residence','Villa Coolibah dengan ruang makan berdinding kaca':'Villa Coolibah with its glass-walled dining room','Taman dan teras Cilandak Residence di malam hari':'Garden and terrace of Cilandak Residence at night','Desain ruang Tanzil Dental Care dengan kabinet putih dan cokelat':'Tanzil Dental Care room design with white and brown cabinets','Desain 3D ruang tangga Villa Coolibah':'3D design of the Villa Coolibah stairwell'};
+const teks=[],rapi=t=>t.trim().replace(/\s+/g,' '),jalanTeks=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+while(jalanTeks.nextNode()){const n=jalanTeks.currentNode,t=n.data,en=EN[rapi(t)];if(en&&!n.parentElement.closest('script,style,output'))teks.push([v=>n.data=v,t,t.replace(t.trim(),()=>en)])}
+all('[alt],[aria-label],[placeholder]').forEach(e=>['alt','aria-label','placeholder'].forEach(a=>{const t=e.getAttribute(a);if(EN[t])teks.push([v=>e.setAttribute(a,v),t,EN[t]])}));
+const desk=document.querySelector('meta[name=description]'),deskId=desk.content;
+const bahasa=b=>{bhs=b;teks.forEach(([set,id,en])=>set(b==='en'?en:id));document.documentElement.lang=b;
+  desk.content=b==='en'?'Architect and contractor in one team. We design and build homes, villas and business spaces in Greater Jakarta, Cikarang and Bandung.':deskId;
+  $('wa').href='https://wa.me/62817747555?text='+encodeURIComponent(sapa[b]);
+  all('[data-lang]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.lang===b));tulis()};
+all('[data-lang]').forEach(x=>x.addEventListener('click',()=>{bahasa(x.dataset.lang);try{localStorage.setItem('bahasa',x.dataset.lang)}catch{}}));
+try{if(localStorage.getItem('bahasa')==='en')bahasa('en')}catch{}
+
+// Full-screen menu: jump to the section behind the curtain, then shrink it away
+const menu=$('menu'),tutup=()=>{if(calm)menu.close();else menu.classList.add('shut')};
+$('menuBtn').addEventListener('click',()=>{menu.classList.remove('shut');menu.showModal()});
+$('menuX').addEventListener('click',tutup);menu.addEventListener('cancel',e=>{e.preventDefault();tutup()});
+menu.addEventListener('animationend',e=>{if(e.animationName==='tutup')menu.close()});
+all('#menu li a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();document.querySelector(a.hash).scrollIntoView({behavior:'instant'});tutup()}));
+$('th').textContent=new Date().getFullYear();
+// Keep a half-written brief when the page is updated
+const hot=self.claude?.hot;
+hot?.snapshot(()=>({on:all('#brief input:checked').map(e=>e.id),c:$('cerita').value}));
+hot?.ready?.(d=>{(d?.on||[]).forEach(i=>{if($(i))$(i).checked=true});if(d?.c)$('cerita').value=d.c;tulis()});
+}
+</script>
+</body>
+</html>
